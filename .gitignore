@@ -1,7 +1,19 @@
-.venv/ 
-__pycache__/ 
-*.pyc 
-*.log 
-.idea/ 
-.vscode/ 
-send.log 
+# Виртуальное окружение
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python кэш
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Файлы логов
+*.log
